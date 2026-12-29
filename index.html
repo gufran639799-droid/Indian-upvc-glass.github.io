@@ -5685,15 +5685,6 @@ document.getElementById('gc-close').addEventListener('click',()=>history.back())
     ['input', 'change'].forEach((n) => { const ev = new Event(n, { bubbles: true }); ev.iugPick = true; inp.dispatchEvent(ev); });
   });
   document.addEventListener('pointerdown', (e) => { if (!box.contains(e.target) && e.target !== inp) hide(); });
-})();
-</script>
-<button type="button" id="gc-open" class="no-print" style="position:fixed;left:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:40;background:#0369a1;color:#fff;padding:10px 14px;border-radius:999px;font-weight:700">🪟 Glass</button>
-if ('serviceWorker' in navigator) {
-window.addEventListener('load', () => {
-navigator.serviceWorker.register('./sw.js')
-.then(reg => console.log('SW registered:', reg))
-.catch(err => console.log('SW failed:', err));
-});
-}
+  
 </body>
 </html>
